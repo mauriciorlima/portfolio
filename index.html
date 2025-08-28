@@ -1,27 +1,110 @@
 <!DOCTYPE html>
-<html lang="pr-br">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfolio</title>
+    <title>Portfólio - Maurício Rodrigues</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Portfolio com Meus Projetos</h1>
-    <h2>Maurício Rodrigues Lima</h2>
-    <img src="img/1267639.jpg" alt="Foto Perfil">
-    <P>Sou de Imperatriz-MA, a 2º maior cidade do maranhão, presente no   <strong>Brasil</strong>, região Norte/Nordeste.</P>
-    <h2>Minhas Habilidades</h2>
-    <ol>
-        <li>HTML Básico</li>
-        <li>CSS Básico</li>
-        <li>Javascript Básico</li>
-    </ol>
-    <h2>Links Uteis Sobre Mim</h2>
-    <ul>
-        <li><a href="img/1267639.jpg">Minhas Imagens</a></li>
-        <li><a href="http://wwww.nostru.com.br">Meu Blog</a></li>
-        <li><a href="https://www.linkedin.com/in/mauricio-rodrigues-3803b9240/">Linkedin</a></li>
-    </ul>
-  </body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Maurício R.</a>
+            <ul class="nav-links">
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#experience">Experiência</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="container">
+            <h1>Desenvolvedor Web</h1>
+            <p>Criando soluções modernas e funcionais para a web.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="container">
+            <h2>Sobre Mim</h2>
+            <img src="img/1267639.jpg" alt="Foto de Perfil" class="profile-pic-minimal">
+            <p>Sou de Imperatriz-MA, a 2ª maior cidade do Maranhão. Sou um apaixonado por tecnologia e programação, sempre buscando aprender e criar novas soluções. Tenho experiência com as tecnologias fundamentais da web e estou sempre pronto para novos desafios.</p>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h2>Portfólio</h2>
+            <div class="portfolio-grid">
+                <!-- Placeholder for Project 1 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250" alt="Projeto 1">
+                    <h3>Projeto Um</h3>
+                    <p>Uma breve descrição do projeto, destacando as tecnologias utilizadas.</p>
+                </div>
+                <!-- Placeholder for Project 2 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250" alt="Projeto 2">
+                    <h3>Projeto Dois</h3>
+                    <p>Uma breve descrição do projeto, destacando as tecnologias utilizadas.</p>
+                </div>
+                <!-- Placeholder for Project 3 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250" alt="Projeto 3">
+                    <h3>Projeto Três</h3>
+                    <p>Uma breve descrição do projeto, destacando as tecnologias utilizadas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="container">
+            <h2>Experiência</h2>
+            <div class="timeline">
+                <!-- Placeholder for Experience 1 -->
+                <div class="timeline-item">
+                    <h3>Empresa A - Desenvolvedor Frontend</h3>
+                    <p><strong>2022 - Presente</strong></p>
+                    <p>Responsável pelo desenvolvimento e manutenção de interfaces de usuário.</p>
+                </div>
+                <!-- Placeholder for Experience 2 -->
+                <div class="timeline-item">
+                    <h3>Empresa B - Estagiário de TI</h3>
+                    <p><strong>2021 - 2022</strong></p>
+                    <p>Suporte técnico e desenvolvimento de pequenos scripts de automação.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="container">
+            <h2>Stack</h2>
+            <ul class="stack-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React</li>
+                <li>Node.js</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contato</h2>
+            <p>Vamos conversar! Entre em contato através dos links abaixo:</p>
+            <ul>
+                <li><a href="https://www.linkedin.com/in/mauricio-rodrigues-3803b9240/">Linkedin</a></li>
+                <li><a href="mailto:seu-email@example.com">Email</a></li>
+                <li><a href="https://github.com/seu-usuario">GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Maurício Rodrigues. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
